@@ -37,7 +37,7 @@ I am a first-year PhD candidate at the HKUST NLP Group, supervised by Professor 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023) — Co-author
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023) — Co-author
 
-The full publication list with citations is also available on the [Publications](/publications/) page.
+The full publication list with citations is also available on the [Publications](publications/) page.
 
 ## Awards
 
